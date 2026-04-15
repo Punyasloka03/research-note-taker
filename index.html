@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Research Note Taker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Research Note Taker</h1>
+            <button id="download-btn">Download as PDF</button>
+        </header>
+        <main>
+            <textarea id="markdown-input" placeholder="Type your research notes in Markdown here..."></textarea>
+            <div id="preview" class="markdown-body"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

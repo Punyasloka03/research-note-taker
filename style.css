@@ -1,0 +1,41 @@
+body, html {
+    margin: 0; padding: 0; height: 100%;
+    font-family: 'Inter', sans-serif;
+    background: #fdfdfd;
+}
+
+.app-container {
+    display: flex; flex-direction: column; height: 100vh;
+}
+
+header {
+    padding: 1rem 2rem;
+    display: flex; justify-content: space-between; align-items: center;
+    background: #2c3e50; color: white;
+}
+
+main {
+    display: flex; flex: 1; overflow: hidden;
+}
+
+#markdown-input, #preview {
+    flex: 1; padding: 2rem; overflow-y: auto; outline: none;
+}
+
+#markdown-input {
+    border: none; border-right: 1px solid #ddd;
+    font-family: 'Courier New', monospace; font-size: 1rem;
+    background: #f9f9f9; resize: none;
+}
+
+.markdown-body {
+    background: white; line-height: 1.6;
+}
+
+button {
+    background: #27ae60; color: white; border: none;
+    padding: 10px 20px; border-radius: 5px; cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #219150; }
